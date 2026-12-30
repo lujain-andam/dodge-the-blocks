@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dodge the Blocks</title>
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main>
+<header><div><p class="eyebrow">WEBGL ARCADE</p><h1>Dodge the Blocks<span>.</span></h1></div><span class="tag">LAB 03</span></header>
+<div class="scoreboard"><div><small>SCORE</small><strong id="score">0000</strong></div><div><small>BEST SCORE</small><strong id="best">0000</strong></div><div><small>LEVEL</small><strong id="level">01</strong></div></div>
+<div class="arena">
+<canvas id="game" width="480" height="500" aria-label="Game arena"></canvas>
+<div id="overlay" class="overlay">
+<div class="symbol">◆</div>
+<h2 id="message">Ready to dodge?</h2>
+<p id="description">Move the cyan block and avoid falling obstacles. Survive as long as you can.</p>
+<button id="start">Start game <span>→</span></button>
+</div>
+</div>
+<div class="controls"><button id="left" aria-label="Move left">←</button><div><strong>Move left / right</strong><small>Arrow keys or A / D</small></div><button id="right" aria-label="Move right">→</button></div>
+<footer><span><i class="dot cyan"></i> Player</span><span><i class="dot coral"></i> Obstacle</span><span>Native WebGL · No dependencies</span></footer>
+</main>
+</body>
+</html>
