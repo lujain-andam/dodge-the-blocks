@@ -66,6 +66,6 @@ dodge-the-blocks/
 The game requires a browser with WebGL support. Scores are saved locally, not shared between devices. There is no multiplayer or online leaderboard.
 
 ## Author
-[Your Name] — BS Information Technology
+Lujain Andam
 
 Lab 3 — WebGL Game Development
